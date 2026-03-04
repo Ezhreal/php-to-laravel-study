@@ -9,7 +9,7 @@ require '../bootstrap/app.php';
 class HomeController {
     public function index ()
     {
-        dd(view('Teste'));
+       
     }
 }
 
